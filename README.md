@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="96" height="96" alt="zhaopq">
+<a href="https://github.com/zhaopq123"><img src="assets/avatar.png" width="96" height="96" alt="zhaopq"></a>
 
 # zhaopq
 
@@ -32,6 +32,18 @@
 同时持续开源 AI 工具与 MCP 服务：共享记忆、联网搜索、图像视频生成、网文写作、图表设计等，全部 MIT。
 
 **常用技术**：Python · Node.js · Vue 3 · Kotlin · SQLite · Docker
+
+---
+
+## 🤝 欢迎合作
+
+| 方向 | 想找 |
+|---|---|
+| **无人零售** | 智能无人咖啡机 · 无人冰淇淋机 · 无人调酒机 —— 点位合作 / 渠道合作 / 设备采购 |
+| **WorkBuddy 企业版** | 想把 AI 用进业务的企业客户（腾讯云渠道伙伴） |
+| **软件定制开发** | 有官网 / 小程序 / 内部系统 / AI 应用定制需求的企业客户 |
+
+有相关需求或资源，欢迎邮件联系：[ethan.zhao.dev@outlook.com](mailto:ethan.zhao.dev@outlook.com)
 
 ---
 
