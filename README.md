@@ -4,7 +4,9 @@
 
 # zhaopq
 
-**软件开发（AI 落地）· 无人零售 · 咖啡机销售 · 社媒运营 · 腾讯云伙伴业务**
+**软件开发（AI 落地）· 无人零售 · 社媒运营 · 腾讯云伙伴业务**
+
+无人零售：无人咖啡机 · 无人冰淇淋机 · 无人调酒机
 
 [![GitHub](https://img.shields.io/badge/GitHub-zhaopq123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zhaopq123)
 [![Gitee](https://img.shields.io/badge/Gitee-zhaopq-c71d23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/zhaopq)
@@ -18,13 +20,12 @@
 
 ## 👋 关于我
 
-用 AI 把业务落到实处。目前在做五条业务线：
+用 AI 把业务落到实处。目前在做四条业务线：
 
 | 业务线 | 方向 |
 |---|---|
 | 💻 **软件开发** | 软件定制 → AI 落地 |
-| 🏪 **无人零售** | 智能零售设备方案与客户拓展 |
-| ☕ **咖啡机销售** | 商用咖啡机选型、报价与询盘 |
+| 🏪 **无人零售** | 无人咖啡机 · 无人冰淇淋机 · 无人调酒机 |
 | 📣 **社媒运营** | 内容获客与账号运营 |
 | ☁️ **腾讯云伙伴业务** | WorkBuddy Enterprise / 乐享 AI 知识库 / 腾讯会议等产品销售 |
 
