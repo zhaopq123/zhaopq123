@@ -2,8 +2,6 @@
 
 # zhaopq
 
-**用 AI 解决真问题**
-
 [GitHub](https://github.com/zhaopq123) · [Gitee](https://gitee.com/zhaopq) · [Email](mailto:ethan.zhao.dev@outlook.com)
 
 **14 个开源项目** · 6 个 MCP 服务 · 全部 **MIT**
