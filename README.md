@@ -1,16 +1,12 @@
 <div align="center">
 
-# 你好，我是 zhaopq 👋
+# zhaopq
 
-**用 AI 解决真问题** —— 白天跑无人零售设备 / 咖啡机外贸 / 软件定制，业余写 MCP 服务并开源
+**用 AI 解决真问题**
 
-目标 **FDE（前沿部署工程师）**：把方案从「能演示」推到「客户现场真能用」
+[GitHub](https://github.com/zhaopq123) · [Gitee](https://gitee.com/zhaopq) · [Email](mailto:ethan.zhao.dev@outlook.com)
 
-[![Profile views](https://komarev.com/ghpvc/?username=zhaopq123&color=blueviolet)](https://github.com/zhaopq123)
-[![Email](https://img.shields.io/badge/Email-ethan.zhao.dev%40outlook.com-blue)](mailto:ethan.zhao.dev@outlook.com)
-[![Gitee](https://img.shields.io/badge/Gitee-zhaopq-c71d23)](https://gitee.com/zhaopq)
-
-**14 个开源项目** · 6 个 MCP 服务 · 全部 **MIT** · 4 个服务在生产 7×24 跑着
+**14 个开源项目** · 6 个 MCP 服务 · 全部 **MIT**
 
 </div>
 
@@ -39,64 +35,3 @@
 
 > 🇨🇳 以上项目在 **[Gitee](https://gitee.com/zhaopq)** 同步镜像（国内直连）
 > · 每个仓库都带安装手册与真机自检脚本，克隆下来就能跑通，不用自己摸索。
-
----
-
-## 🔭 在做的事
-
-**业务线**
-
-- 🥤 **无人零售设备** —— 咖啡机器人选型、销售与落地
-- 🌍 **咖啡机外贸** —— 出口业务，客户覆盖哥伦比亚等地
-- 💻 **软件定制开发** —— 从需求到交付
-- 🏢 **企业数字化** —— 把纸质流程搬到线上，让数据真正流转
-
-**技术线**
-
-- 🤖 **MCP 服务开发** —— 共享记忆 / 联网搜索 / 图像与视频生成 / 图表设计 / 网文写作，全部开源
-- 📱 **手机自动化** —— 用无障碍服务把手机变成 Agent 的手和眼（shunshou）
-- ⚙️ **自托管** —— 生产服务跑在一台 Android 手机上的 Linux 容器里，runit 守护 7×24 在线
-- 📝 **内容运营** —— 抖音「小赵聊软件」/ 小红书「小赵无人零售」
-
----
-
-## 🤝 能一起做的事
-
-- **业务侧 AI 落地** —— 把重复流程接成 Agent / 知识库 / 自动化，从需求到上线我一个人推到底
-- **MCP 服务定制与私有部署** —— 上面这些自建服务可以当脚手架，也接受按你的业务改造
-- **手机自动化方案** —— 把手动刷手机的动作交给 Agent，读屏/点击/输入/截图全链路可编程
-- **设备选型与外贸** —— 咖啡机 / 无人零售设备的选型、落地与出口
-
-有具体场景想聊，发邮件或提 Issue 都行。
-
----
-
-## 🛠 技术栈
-
-| 层面 | 用的东西 |
-|---|---|
-| 语言 | `Python` `Kotlin` `Node.js` `Shell` |
-| AI 工程 | `MCP 协议` `FastMCP` `AI Agent 编排` `LLM API 集成` |
-| 移动端 | `Android 无障碍服务` `dispatchGesture` `PackageInstaller` `零第三方依赖 Kotlin App` |
-| 数据 | `SQLite` `Markdown + git 存储` |
-| 部署运维 | `Docker` `runit / systemd` `Termux + proot` `反向代理` |
-| 前端与产出 | `HTML/CSS` `HTMX` `SVG 代码渲染` `单文件产物` |
-
----
-
-## 📮 联系我
-
-- 📧 **ethan.zhao.dev@outlook.com**（优先）
-- 📧 zhaopq999@163.com
-
----
-
-<div align="center">
-
-**擅长把合适的工具接起来、让它真的产出结果。**
-
-相信「能跑起来」比「写得漂亮」更重要 —— 所以我的服务都在真实业务里跑着，不在 demo 里。
-
-<sub>项目表随开源进度更新 · 最近更新 2026-12</sub>
-
-</div>
