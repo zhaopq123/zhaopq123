@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-ethan.zhao.dev%40outlook.com-blue)](mailto:ethan.zhao.dev@outlook.com)
 [![Gitee](https://img.shields.io/badge/Gitee-zhaopq-c71d23)](https://gitee.com/zhaopq)
 
-**13 个开源项目** · 6 个 MCP 服务 · 全部 **MIT** · 4 个服务在生产 7×24 跑着
+**14 个开源项目** · 6 个 MCP 服务 · 全部 **MIT** · 4 个服务在生产 7×24 跑着
 
 </div>
 
@@ -19,6 +19,27 @@
 ## 🚀 精选项目
 
 <table>
+<tr>
+<td width="100%" valign="top">
+
+### 🌱 WorkBuddy-Daily（最新开源）
+
+**WorkBuddy 每日签到自动化 + 多账号可视化看板**
+
+自动完成每日签到、成长任务、互动玩法与领奖，再配一套多账号 Web 管理台：积分趋势、套餐到期、签到活动、操作中心、运行日志全在一屏。
+
+- **多账号看板**：Vue 3 + Element Plus + Chart.js，深浅主题、移动端适配
+- **操作中心**：手动签到、伙伴旅行领积分、抽奖 / 盲盒 / 连签兑换 / 补签卡 / 礼包补偿 / 徽章、刷新 Token
+- **官方微信扫码登录**：与客户端一致的官方链路，扫码即加，无需手填 Token
+- **账号管理**：Token 到期检查、过期提示、重新扫码登录、删除账号
+- **轻量调度器**：替代 crond，带任务超时看门狗与并发保护
+
+![WorkBuddy 看板](assets/workbuddy-daily.png)
+
+[GitHub](https://github.com/zhaopq123/WorkBuddy-Daily) · [Gitee](https://gitee.com/zhaopq/WorkBuddy-Daily)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -139,6 +160,7 @@
 <!-- SYNC:PROJECTS:START -->
 | 项目 | 一句话 | 技术点 |
 |---|---|---|
+| **[WorkBuddy-Daily](https://github.com/zhaopq123/WorkBuddy-Daily)** | WorkBuddy 每日签到自动化 + 多账号可视化看板 | 多账号看板（Vue 3 + Element Plus + Chart.js）· 官方微信扫码登录 · 操作中心（手动签到/伙伴旅行/抽奖等）· Token 到期检查与账号删除 · 轻量调度器（看门狗/并发保护）· 45 项自动化任务 · 8 项玩法 |
 | **[shunshou](https://github.com/zhaopq123/shunshou)** | 让 AI 零截图操控安卓手机 | 无障碍服务读屏 · 节点序号精准点击 · 端侧 HTTP + 4 位 token · APK 自更新 · 覆盖安装后无障碍自愈 · 不插线不开开发者模式 · ADB 兜底 |
 | **[websearch-mcp](https://github.com/zhaopq123/websearch-mcp)** | 给 AI 的联网搜索服务 | 多引擎直连与代理分流 · 节点池自运维 · 权威源分级 · 代理挂了自动降级直连 · 9 工具 · 484 测试 |
 | **[shared-memory-mcp](https://github.com/zhaopq123/shared-memory-mcp)** | 给 AI Agent 的共享记忆服务 | Markdown+git 存储 · 多租户硬隔离 · 会话生命周期 · 9 工具（+7 别名）· 581 测试 |
