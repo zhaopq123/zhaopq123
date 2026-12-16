@@ -1,4 +1,8 @@
 {
+  "WorkBuddy-Daily": {
+    "tagline": "WorkBuddy 每日签到自动化 + 多账号可视化看板",
+    "tech": "多账号看板（Vue 3 + Element Plus + Chart.js）· 官方微信扫码登录 · 操作中心（手动签到/伙伴旅行/抽奖等）· Token 到期检查与账号删除 · 轻量调度器（看门狗/并发保护）· 45 项自动化任务 · 8 项玩法"
+  },
   "phone-control-skill": {
     "tagline": "给 AI Agent 的安卓手机控制技能",
     "tech": "UI 树按文字点击 · act 动作即验证 · batch 变量/条件/循环 · uiautomator2 快路 · Windows OCR 视觉兜底 · 多机并发 · 纯标准库（u2 可选）"
