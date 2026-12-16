@@ -1,12 +1,36 @@
 <div align="center">
 
+<img src="assets/avatar.png" width="96" height="96" alt="zhaopq">
+
 # zhaopq
 
-[GitHub](https://github.com/zhaopq123) · [Gitee](https://gitee.com/zhaopq) · [Email](mailto:ethan.zhao.dev@outlook.com)
+**软件开发（AI 落地）· 无人零售 · 咖啡机销售 · 社媒运营 · 腾讯云伙伴业务**
+
+[![GitHub](https://img.shields.io/badge/GitHub-zhaopq123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zhaopq123)
+[![Gitee](https://img.shields.io/badge/Gitee-zhaopq-c71d23?style=for-the-badge&logo=gitee&logoColor=white)](https://gitee.com/zhaopq)
+[![Email](https://img.shields.io/badge/Email-ethan.zhao.dev%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:ethan.zhao.dev@outlook.com)
 
 **14 个开源项目** · 6 个 MCP 服务 · 全部 **MIT**
 
 </div>
+
+---
+
+## 👋 关于我
+
+用 AI 把业务落到实处。目前在做五条业务线：
+
+| 业务线 | 方向 |
+|---|---|
+| 💻 **软件开发** | 软件定制 → AI 落地 |
+| 🏪 **无人零售** | 智能零售设备方案与客户拓展 |
+| ☕ **咖啡机销售** | 商用咖啡机选型、报价与询盘 |
+| 📣 **社媒运营** | 内容获客与账号运营 |
+| ☁️ **腾讯云伙伴业务** | WorkBuddy Enterprise / 乐享 AI 知识库 / 腾讯会议等产品销售 |
+
+同时持续开源 AI 工具与 MCP 服务：共享记忆、联网搜索、图像视频生成、网文写作、图表设计等，全部 MIT。
+
+**常用技术**：Python · Node.js · Vue 3 · Kotlin · SQLite · Docker
 
 ---
 
