@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td width="100%" valign="top">
+<td width="100%" colspan="2" valign="top">
 
 ### 🌱 WorkBuddy-Daily（最新开源）
 
