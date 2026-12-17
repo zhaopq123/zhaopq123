@@ -82,11 +82,32 @@ def fetch_repos() -> tuple[list[dict], list[str]]:
     return repos, skipped
 
 
+GROUPS = [
+    ("ai", "🤖 AI 应用与数据"),
+    ("app", "🛠 应用与自动化"),
+    ("mcp", "🔌 MCP 服务"),
+    ("tool", "🧰 技能与工具"),
+    ("template", "📦 模板与示例"),
+    ("other", "📚 其他"),
+]
+
+
+GROUPS = [
+    ("ai", "🤖 AI 应用与数据"),
+    ("app", "🛠 应用与自动化"),
+    ("mcp", "🔌 MCP 服务"),
+    ("tool", "🧰 技能与工具"),
+    ("template", "📦 模板与示例"),
+    ("other", "📚 其他"),
+]
+
+
 def render_table(repos: list[dict], meta: dict) -> tuple[str, list[str]]:
-    """返回 (表格 markdown, 需要人工补充 meta 的项目名列表)。"""
-    rows, need_meta = [], []
+    """返回 (按用途分组的 2 列表格 markdown, 需要人工补充 meta 的项目名列表)。"""
+    grouped: dict[str, list[str]] = {}
+    need_meta = []
     seen = set()
-    # meta 里声明的优先（保持人工排的顺序）
+    # meta 里声明的优先（保持人工排的顺序与分组）
     for name, info in meta.items():
         repo = next((r for r in repos if r["name"] == name), None)
         if not repo:
@@ -95,7 +116,8 @@ def render_table(repos: list[dict], meta: dict) -> tuple[str, list[str]]:
         desc = repo.get("description") or ""
         tagline = info.get("tagline") or desc.split("：")[0].split(" — ")[0] or name
         tech = info.get("tech") or "—"
-        rows.append(f"| **[{name}]({url})**<br>{tagline} | {tech} |")
+        group = info.get("group") or "tool"
+        grouped.setdefault(group, []).append(f"| **[{name}]({url})**<br>{tagline} | {tech} |")
         seen.add(name)
     # GitHub 上有、meta 里没有的 → 用 description 兜底，提醒补
     for r in repos:
@@ -103,12 +125,17 @@ def render_table(repos: list[dict], meta: dict) -> tuple[str, list[str]]:
         if name in seen:
             continue
         desc = (r.get("description") or "").strip() or "（待补充简介）"
-        rows.append(f"| **[{name}]({r['html_url']})**<br>{desc} | — |")
+        grouped.setdefault("other", []).append(f"| **[{name}]({r['html_url']})**<br>{desc} | — |")
         need_meta.append(name)
-    if not rows:
+    parts = []
+    for key, title in GROUPS:
+        rows = grouped.get(key) or []
+        if not rows:
+            continue
+        parts.append("### %s（%d）\n\n| 项目 | 技术点 |\n|---|---|\n%s" % (title, len(rows), "\n".join(rows)))
+    if not parts:
         return "（暂无公开项目）", []
-    header = "| 项目 | 技术点 |\n|---|---|"
-    return header + "\n" + "\n".join(rows), need_meta
+    return "\n\n".join(parts), need_meta
 
 
 def replace_section(readme: str, table: str) -> str:
