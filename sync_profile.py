@@ -95,7 +95,7 @@ def render_table(repos: list[dict], meta: dict) -> tuple[str, list[str]]:
         desc = repo.get("description") or ""
         tagline = info.get("tagline") or desc.split("：")[0].split(" — ")[0] or name
         tech = info.get("tech") or "—"
-        rows.append(f"| **[{name}]({url})** | {tagline} | {tech} |")
+        rows.append(f"| **[{name}]({url})**<br>{tagline} | {tech} |")
         seen.add(name)
     # GitHub 上有、meta 里没有的 → 用 description 兜底，提醒补
     for r in repos:
@@ -103,11 +103,11 @@ def render_table(repos: list[dict], meta: dict) -> tuple[str, list[str]]:
         if name in seen:
             continue
         desc = (r.get("description") or "").strip() or "（待补充简介）"
-        rows.append(f"| **[{name}]({r['html_url']})** | {desc} | — |")
+        rows.append(f"| **[{name}]({r['html_url']})**<br>{desc} | — |")
         need_meta.append(name)
     if not rows:
         return "（暂无公开项目）", []
-    header = "| 项目 | 一句话 | 技术点 |\n|---|---|---|"
+    header = "| 项目 | 技术点 |\n|---|---|"
     return header + "\n" + "\n".join(rows), need_meta
 
 
